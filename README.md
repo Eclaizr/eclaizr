@@ -1,24 +1,64 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=Hi%20!%20I'm%20Eclairz&fontSize=50&color=0:1D5927,100:3AD650&stroke=21FF42&text-align=center" alt="venom banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=Hello%20!%20I'm%20Claire&fontSize=50&color=0:00401A,100:4B0082&stroke=8AB9F1&text-align=center" alt="venom banner"/>
 </p>
 
-<h3 align="center">Student in networking and computer sciences</h3><br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/STUDENT-Networking_%26_Computer_Science-161b22?style=for-the-badge&labelColor=1a7f37" />
+  <img src="https://img.shields.io/badge/FOCUS-5G_Core_%26_IMS-161b22?style=for-the-badge&labelColor=1f6f6b" />
+  <br/>
+  <img src="https://img.shields.io/badge/STACK-Open5GS_%C2%B7_srsRAN_%C2%B7_Kubernetes-161b22?style=for-the-badge&labelColor=3b3f9e" />
+  <img src="https://img.shields.io/badge/BUILDING-Network_Automation-161b22?style=for-the-badge&labelColor=5b2bb5" />
 
-- 🔭 I’m currently working on : **automate the deployment of 5G and open-source network functions / IMS integration**
-- 👩🏻‍🍳 ₊˚🍪 Personal projects : **Developing an intelligent cooking recipe vault app, trying to restore old projects that I did when I wasn't familiar with Github**
+  ### About me
 
-- 🌱 I’m currently learning and practicing : **Kubernetes, Flask, Python, Open5GS, srsRAN**
-
-- ⚡ facts about me : **I <span title="!!!!!!!">(really) like cats</span>** + music enjoyer |-/🤘
-</p>
+- 📡 **Currently working on** : automating 5G & open-source network function deployments, IMS integration
+- 🍪 **Side projects** : a smart recipe vault app, and reviving my old pre-GitHub projects
+- 🌱 **Learning** : `Kubernetes` `Flask` `Python` `Open5GS` `srsRAN`
+- 🎧 **facts about me** : cat person & music enjoyer 🤘
 
 <p align="center">
   <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExajZhZG5hdnY2aTQ2dTU2ZGV1eGwyNzNuYWtxajNnbzNzYWtxdzYzaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3oKIPnAiaMCws8nOsE/giphy.gif" width="300" />
 </p>
 
-<h3 align="left">Languages and tools :</h3>
-<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="30" height="30"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a>  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> </p>
-<br\>
-<br\>
+### Languages & tools
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB" />
+      <img src="https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=A8B9CC" />
+      <img src="https://img.shields.io/badge/Bash-161b22?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web & data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Flask-161b22?style=for-the-badge&logo=flask&logoColor=white" />
+      <img src="https://img.shields.io/badge/HTML-161b22?style=for-the-badge&logo=html5&logoColor=E34F26" />
+      <img src="https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css&logoColor=1572B6" />
+      <img src="https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+      <img src="https://img.shields.io/badge/SQLite-161b22?style=for-the-badge&logo=sqlite&logoColor=4FA3D1" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infra & DevOps</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624" />
+      <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED" />
+      <img src="https://img.shields.io/badge/Kubernetes-161b22?style=for-the-badge&logo=kubernetes&logoColor=326CE5" />
+      <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Telecom</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/5G-Open5GS-161b22?style=for-the-badge&labelColor=1a7f37" />
+      <img src="https://img.shields.io/badge/RAN-srsRAN-161b22?style=for-the-badge&labelColor=3b3f9e" />
+    </td>
+  </tr>
+</table>
+
+
 <img src="https://github.com/Eclaizr/eclaizr/blob/output/github-contribution-grid-snake-dark.svg" alt="Github contributions" />
 
